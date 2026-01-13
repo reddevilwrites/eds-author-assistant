@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Columns",
+    "cssClass": "columns",
+    "description": "Versatile block for side-by-side layouts. Default is 1 row with N columns.",
+    "elements": ["text", "image", "button"],
+    "structure": "Single row with 2 or 3 columns.",
+    "variants": {
+      "default": { "minRows": 1, "maxRows": 1, "description": "Standard side-by-side layout." },
+      "center": { "minRows": 1, "maxRows": 1, "description": "Centered columns with balanced imagery." },
+      "background": { "minRows": 1, "maxRows": 1, "description": "Columns with a background color/image row." }
+    }
+  },
+  {
+    "name": "Cards",
+    "cssClass": "cards",
+    "description": "A grid of items. Default is a vertical list in the table for authoring.",
+    "elements": ["image", "title (h3)", "text", "link"],
+    "structure": "Multiple rows. One row per card.",
+    "variants": {
+      "default": { "minRows": 2, "description": "Standard grid of cards (e.g., News/Products)." },
+      "quad": { "minRows": 1, "maxRows": 1, "description": "Amazon-style 2x2 grid contained in one row." },
+      "featured": { "minRows": 1, "maxRows": 3, "description": "Highlights specific top-tier items." }
+    }
+  },
+  {
+    "name": "Hero",
+    "cssClass": "hero",
+    "description": "High-impact banner. Supports split or overlaid text.",
+    "elements": ["image (background)", "h1", "h2", "button"],
+    "structure": "Typically 1 row with 2 columns (Image | Text).",
+    "variants": {
+      "default": { "minRows": 1, "maxRows": 1, "description": "Split layout: Image one side, text the other." },
+      "overlay": { "minRows": 1, "maxRows": 1, "description": "Text overlaid on top of a full-bleed image." }
+    }
+  },
+  {
+    "name": "Accordion",
+    "cssClass": "accordion",
+    "description": "Expandable list for FAQs or detailed technical specs.",
+    "elements": ["question", "answer"],
+    "structure": "Each row is one item. Col 1: Question, Col 2: Answer.",
+    "variants": {
+      "default": { "minRows": 1, "description": "Standard Q&A stack." },
+      "multi-column": { "minRows": 1, "description": "Two columns of accordion items side-by-side." }
+    }
+  },
+  {
+    "name": "Carousel",
+    "cssClass": "carousel",
+    "description": "Horizontal slider with navigation. Must use multiple rows.",
+    "structure": "Multiple rows. One row per slide. Col 1: Image, Col 2: Text.",
+    "variants": {
+      "default": { "minRows": 2, "description": "Standard product or image slider." },
+      "circle": { "minRows": 2, "description": "Best Buy style category slider with round icons." },
+      "full-width": { "minRows": 2, "description": "Large edge-to-edge sliding banners." }
+    }
+  }
+]
